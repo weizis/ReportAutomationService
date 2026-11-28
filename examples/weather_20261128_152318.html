@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Daily Weather Report</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f1f5f9;
+            color: #1e293b;
+            margin: 0;
+            padding: 40px 20px;
+        }
+
+        .container {
+            max-width: 1050px;
+            margin: auto;
+        }
+
+        header {
+            background: #1e293b;
+            color: white;
+            padding: 30px;
+            border-radius: 12px;
+            margin-bottom: 24px;
+        }
+
+        header h1 {
+            margin-top: 0;
+        }
+
+        header p {
+            color: #cbd5e1;
+            margin-bottom: 0;
+        }
+
+        .metrics {
+            display: grid;
+            grid-template-columns: repeat(
+                auto-fit, minmax(220px, 1fr)
+            );
+            gap: 16px;
+            margin-bottom: 30px;
+        }
+
+        .metric {
+            background: white;
+            padding: 22px;
+            border-radius: 10px;
+            border: 1px solid #e2e8f0;
+        }
+
+        .metric span {
+            font-size: 14px;
+            color: #64748b;
+        }
+
+        .metric strong {
+            display: block;
+            font-size: 28px;
+            margin-top: 10px;
+        }
+
+        .table-wrapper {
+            background: white;
+            border-radius: 10px;
+            padding: 24px;
+            overflow-x: auto;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        th, td {
+            padding: 13px;
+            text-align: left;
+            border-bottom: 1px solid #e2e8f0;
+        }
+
+        th {
+            background: #334155;
+            color: white;
+        }
+
+        tr:nth-child(even) {
+            background: #f8fafc;
+        }
+
+        a {
+            color: #2563eb;
+        }
+
+        footer {
+            margin-top: 24px;
+            font-size: 13px;
+            color: #64748b;
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <header>
+        <h1>Daily Weather Report</h1>
+        <h2>Saint Petersburg</h2>
+        <p>Forecast date: 28.11.2026</p>
+        <p>Generated: 28.11.2026 15:23</p>
+    </header>
+
+    <section class="metrics">
+        <div class="metric">
+            <span>Average temperature</span>
+            <strong>-1.8 °C</strong>
+        </div>
+
+        <div class="metric">
+            <span>Minimum temperature</span>
+            <strong>-3.1 °C</strong>
+        </div>
+
+        <div class="metric">
+            <span>Maximum temperature</span>
+            <strong>0.7 °C</strong>
+        </div>
+
+        <div class="metric">
+            <span>Average humidity</span>
+            <strong>86.2%</strong>
+        </div>
+
+        <div class="metric">
+            <span>Total precipitation</span>
+            <strong>0.8 mm</strong>
+        </div>
+
+        <div class="metric">
+            <span>Maximum wind speed</span>
+            <strong>16.6 km/h</strong>
+        </div>
+    </section>
+
+    <section class="table-wrapper">
+        <h2>Hourly Forecast</h2>
+
+        <p>Processed records: 24</p>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Time</th>
+                    <th>Temperature, °C</th>
+                    <th>Humidity, %</th>
+                    <th>Precipitation, mm</th>
+                    <th>Wind, km/h</th>
+                </tr>
+            </thead>
+            <tbody>
+                
+                <tr>
+                    <td>00:00</td>
+                    <td>-2.5</td>
+                    <td>88</td>
+                    <td>0.0</td>
+                    <td>14.0</td>
+                </tr>
+                
+                <tr>
+                    <td>01:00</td>
+                    <td>-2.6</td>
+                    <td>88</td>
+                    <td>0.0</td>
+                    <td>13.0</td>
+                </tr>
+                
+                <tr>
+                    <td>02:00</td>
+                    <td>-2.9</td>
+                    <td>88</td>
+                    <td>0.0</td>
+                    <td>12.6</td>
+                </tr>
+                
+                <tr>
+                    <td>03:00</td>
+                    <td>-3.1</td>
+                    <td>89</td>
+                    <td>0.0</td>
+                    <td>10.8</td>
+                </tr>
+                
+                <tr>
+                    <td>04:00</td>
+                    <td>-2.8</td>
+                    <td>88</td>
+                    <td>0.0</td>
+                    <td>13.3</td>
+                </tr>
+                
+                <tr>
+                    <td>05:00</td>
+                    <td>-2.7</td>
+                    <td>86</td>
+                    <td>0.0</td>
+                    <td>13.7</td>
+                </tr>
+                
+                <tr>
+                    <td>06:00</td>
+                    <td>-3.0</td>
+                    <td>89</td>
+                    <td>0.0</td>
+                    <td>13.7</td>
+                </tr>
+                
+                <tr>
+                    <td>07:00</td>
+                    <td>-3.0</td>
+                    <td>87</td>
+                    <td>0.0</td>
+                    <td>12.2</td>
+                </tr>
+                
+                <tr>
+                    <td>08:00</td>
+                    <td>-2.8</td>
+                    <td>87</td>
+                    <td>0.0</td>
+                    <td>10.1</td>
+                </tr>
+                
+                <tr>
+                    <td>09:00</td>
+                    <td>-2.3</td>
+                    <td>86</td>
+                    <td>0.0</td>
+                    <td>9.0</td>
+                </tr>
+                
+                <tr>
+                    <td>10:00</td>
+                    <td>-2.3</td>
+                    <td>85</td>
+                    <td>0.0</td>
+                    <td>8.6</td>
+                </tr>
+                
+                <tr>
+                    <td>11:00</td>
+                    <td>-2.6</td>
+                    <td>84</td>
+                    <td>0.0</td>
+                    <td>6.5</td>
+                </tr>
+                
+                <tr>
+                    <td>12:00</td>
+                    <td>-2.5</td>
+                    <td>83</td>
+                    <td>0.0</td>
+                    <td>6.1</td>
+                </tr>
+                
+                <tr>
+                    <td>13:00</td>
+                    <td>-2.4</td>
+                    <td>84</td>
+                    <td>0.0</td>
+                    <td>5.0</td>
+                </tr>
+                
+                <tr>
+                    <td>14:00</td>
+                    <td>-2.1</td>
+                    <td>85</td>
+                    <td>0.0</td>
+                    <td>2.9</td>
+                </tr>
+                
+                <tr>
+                    <td>15:00</td>
+                    <td>-1.5</td>
+                    <td>85</td>
+                    <td>0.0</td>
+                    <td>1.8</td>
+                </tr>
+                
+                <tr>
+                    <td>16:00</td>
+                    <td>-1.2</td>
+                    <td>87</td>
+                    <td>0.0</td>
+                    <td>1.8</td>
+                </tr>
+                
+                <tr>
+                    <td>17:00</td>
+                    <td>0.1</td>
+                    <td>83</td>
+                    <td>0.1</td>
+                    <td>9.4</td>
+                </tr>
+                
+                <tr>
+                    <td>18:00</td>
+                    <td>0.7</td>
+                    <td>81</td>
+                    <td>0.0</td>
+                    <td>16.6</td>
+                </tr>
+                
+                <tr>
+                    <td>19:00</td>
+                    <td>0.5</td>
+                    <td>84</td>
+                    <td>0.0</td>
+                    <td>14.8</td>
+                </tr>
+                
+                <tr>
+                    <td>20:00</td>
+                    <td>-0.8</td>
+                    <td>89</td>
+                    <td>0.5</td>
+                    <td>10.1</td>
+                </tr>
+                
+                <tr>
+                    <td>21:00</td>
+                    <td>-0.7</td>
+                    <td>89</td>
+                    <td>0.0</td>
+                    <td>6.1</td>
+                </tr>
+                
+                <tr>
+                    <td>22:00</td>
+                    <td>-0.4</td>
+                    <td>89</td>
+                    <td>0.0</td>
+                    <td>10.4</td>
+                </tr>
+                
+                <tr>
+                    <td>23:00</td>
+                    <td>-0.3</td>
+                    <td>86</td>
+                    <td>0.2</td>
+                    <td>14.0</td>
+                </tr>
+                
+            </tbody>
+        </table>
+    </section>
+
+    <footer>
+        <p>
+            Data source:
+            <a href="https://open-meteo.com/">Open-Meteo</a>
+        </p>
+
+        <p>
+            <a href="weather_20261128_152318.csv">Download source CSV</a>
+        </p>
+
+        <p>Automatically generated by ReportAutomationService.</p>
+    </footer>
+</div>
+</body>
+</html>
